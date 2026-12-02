@@ -127,11 +127,11 @@ responde `409`.
 
 **Quadro no início:**
 
-![Quadro no início do Sprint 2]
+![Quadro no início do Sprint 2](docs/sprint2-inicio.png)
 
 **Quadro no fim:**
 
-![Quadro no fim do Sprint 2]
+![Quadro no fim do Sprint 2](docs/sprint2-fim.png)
 
 **Placar do `npm run conferir`:**
 

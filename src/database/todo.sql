@@ -27,4 +27,3 @@ INSERT INTO tarefas (titulo, prioridade, status, categoria_id) VALUES
   ('Arrumar o quarto', 'baixa', 'a_fazer', 2);
 
 SELECT * FROM tarefas;
-
